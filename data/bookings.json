@@ -1,0 +1,26 @@
+[
+    {
+        "pnr": "5175234F",
+        "name": "Darshan",
+        "age": 22,
+        "gender": "male",
+        "mobile": "8468875574",
+        "train_no": 103,
+        "train_name": "Intercity Express",
+        "source": "Mumbai",
+        "destination": "Pune",
+        "fare": 500
+    },
+    {
+        "pnr": "BC9A76A9",
+        "name": "Om",
+        "age": 23,
+        "gender": "Male",
+        "mobile": "9322959846",
+        "train_no": 101,
+        "train_name": "Deccan Express",
+        "source": "Pune",
+        "destination": "Mumbai",
+        "fare": 450
+    }
+]
